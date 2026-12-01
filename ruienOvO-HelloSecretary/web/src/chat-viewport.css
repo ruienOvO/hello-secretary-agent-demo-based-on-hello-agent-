@@ -1,0 +1,10 @@
+@media (max-width: 767px) {
+  /* The standalone sheet otherwise overrides the shared viewport dimensions. */
+  .app-shell .assistant-sheet-overlay.assistant-standalone-page {
+    top: var(--sa-vv-top, 0px) !important;
+    bottom: auto !important;
+    height: var(--sa-vvh, 100dvh) !important;
+    min-height: var(--sa-vvh, 100dvh) !important;
+    max-height: var(--sa-vvh, 100dvh) !important;
+  }
+}

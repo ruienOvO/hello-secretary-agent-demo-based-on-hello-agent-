@@ -1,0 +1,5 @@
+hello-agents[web,mcp]==1.0.1
+pypdf==7.2.0
+python-multipart==0.0.34
+tiktoken==0.14.0
+tzdata==2026.6
